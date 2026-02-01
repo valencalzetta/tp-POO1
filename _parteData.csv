@@ -1,0 +1,13 @@
+nomPieza,desc
+Servomotor,Pieza que controla el movimiento de las extremidades
+Sensor de proximidad,Permite detectar objetos cercanos
+Procesador central,Unidad de procesamiento de datos del droide
+Receptor de señales,Capta señales de comunicación y órdenes
+Emisor de hologramas,Permite proyectar mensajes holográficos
+Panel de control,Pantalla para acceder a las funciones del droide
+Traductor galáctico,Permite comunicarse en múltiples idiomas
+Reactor de energía,Fuente de energía principal del droide
+Brazo de reparación,Herramienta para realizar arreglos en el campo
+Escáner de temperatura,Detecta variaciones de temperatura
+Adaptador de interfaz,Conector para interactuar con otros sistemas
+Unidad de memoria,Almacena datos y comandos del droide
